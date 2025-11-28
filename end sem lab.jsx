@@ -48,58 +48,6 @@
         border-radius: 5px;
     }
 
-    button {
-        padding: 10px 18px;
-        font-size: 16px;
-        background: #4a76a8;
-        color: white;
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
-        margin-top: 5px;
-    }
-
-    button:hover {
-        background: #3a5b82;
-    }
-
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        margin-top: 25px;
-    }
-
-    th, td {
-        padding: 12px;
-        border-bottom: 1px solid #ddd;
-        text-align: center;
-    }
-
-    th {
-        background: #4a76a8;
-        color: white;
-    }
-
-    /* NOTIFICATION BOX */
-    #notification {
-        position: fixed;
-        top: -100px;
-        left: 50%;
-        transform: translateX(-50%);
-        background: #ffeaa7;
-        border-left: 8px solid #e19a00;
-        padding: 20px;
-        min-width: 300px;
-        max-width: 500px;
-        border-radius: 8px;
-        font-size: 18px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        transition: all 0.6s ease-in-out;
-        z-index: 999;
-    }
-
     #notification.show {
         top: 20px;
     }
@@ -218,8 +166,7 @@
             renderTable();
         }
     }
-
-    // BIRTHDAY CHECKER
+    
     function checkBirthday() {
         const today = new Date();
         const todayMD = (today.getMonth() + 1).toString().padStart(2, "0") + "-" +
@@ -233,7 +180,6 @@
         }
     }
 
-    // SHOW NOTIFICATION
     function showNotification(message) {
         document.getElementById("messageArea").textContent = message;
         const box = document.getElementById("notification");
@@ -244,15 +190,15 @@
         }, 8000);
     }
 
-    // CLOSE NOTIFICATION
+  
     function closeNotification() {
         document.getElementById("notification").classList.remove("show");
     }
 
-    // Initialize
     renderTable();
     checkBirthday();
 </script>
 
 </body>
 </html>
+
